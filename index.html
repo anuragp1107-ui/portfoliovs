@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio — ANURAG</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">WELCOME TO MY PORTFOLIO
+      </div>
+      <input type="checkbox" id="menu-toggle" hidden>
+      <label for="menu-toggle" class="menu-icon">☰</label>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>+-
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <p class="tagline">Welcome to my portfolio. I am a passionate web developer creating beautiful and functional websites.</p>
+        <h1>Hi, I'm  <span>ANURAG GUPTA</span></h1>
+        <div class="button">
+          <a href="#contact" class="btn primary">Hire Me</a>
+          <a href="/assets/a Resume.pdf" class="btn outline" download>Download Resume</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="bg-skew"></div>
+        <img src="assets/profession img.jpeg" alt="Profile image" />
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-img">
+            <img src="/assets/norml img.jpeg" alt="profile picture" />
+          </div>
+          <div class="about-content">
+            <h3 class="section-subtitle">MY INTRODUCTION</h3>
+            <h2>About Me</h2>
+
+
+            <p>Learn more about my background, experience, and skills.</p>
+            <p><em>Full-stack web developer with a passion for creating beautiful and functional websites.</em></p>
+
+
+            <div class="about-detail">
+              <p><strong>Name:</strong> Anurag Gupta</p>
+              <p><strong>Email:</strong> anuragp1107@gmail.com</p>
+              <p><strong>Phone:</strong> 8573859718</p>
+              <p><strong>Address:</strong> Maurya Nagar, Colonel Ganj, Gonda, India</p>
+            </div>
+
+            <div class="interests">
+              <h3>My Interests</h3>
+              <p><strong>Web Development:</strong> Creating websites with HTML, CSS, and JavaScript.</p>
+              <p><strong>Movies:</strong> I enjoy watching Hollywood movies.</p>
+              <p><strong>Games:</strong> I like playing chess.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<hr>
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section section">
+      <h2>Skills</h2>
+      <div class="skills-slider">
+        <div class="skills-track">
+          <div class="skill-card">
+            <img src="/assets/c.png" alt="C" class="skill-icon">
+            <h3>C</h3>
+            <div class="level-label">high (90%)</div>
+          </div>
+          <div class="skill-card">
+            <img src="/assets/python.png" alt="Python" class="skill-icon">
+            <h3>Python</h3>
+            <div class="level-label">intermediate (70%)</div>
+          </div>
+          <div class="skill-card">
+            <img src="/assets/html.png" alt="HTML" class="skill-icon">
+            <h3>HTML</h3>
+            <div class="level-label">high (85%)</div>
+          </div>
+          <div class="skill-card">
+            <img src="/assets/css.png" alt="CSS" class="skill-icon">
+            <h3>CSS</h3>
+            <div class="level-label">intermediate (80%)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <form class="contact-form" action="https://formsubmit.co/anuragp1107@gmail.com" method="POST">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea rows="5" id="message" name="message" placeholder="Your Message" required></textarea>
+          </div>
+          <div class="button-group">
+            <button type="button" class="btn primary" onclick="sendwhatsapp()">Send Message</button>
+            <button type="submit" class="btn outline">Send Email</button>
+          </div>
+          <input type="hidden" name="_captcha" value="false">
+        </form>
+      </div>
+    </section>
+    <hr>
+
+      <!-- PROJECTS -->
+    <section id="projects" class="projects-section section">
+      <h2 class="section-title">My Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <img src="/assets/github.png" alt="GitHub Search Tool" />
+          <div class="project-info">
+            <h3>GitHub Search Tool</h3>
+            <p>HTML, CSS, JavaScript</p>
+            <a href="https://github.com/anuragp1107-ui/githubtool" target="_blank">View project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer container">
+        <h3>ANURAG GUPTA</h3>
+        <p> I create and experience  with code & creativity</p>
+         <p><h5>Connect with me on social media</h5></p>
+        <div class="social-icons">
+          <a href="https://github.com/anuragp1107-ui" target="_blank" title="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" title="LinkedIn">LinkedIn</a>
+        </div>
+        <p class="copyright">© 2025 Anurag Gupta. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
